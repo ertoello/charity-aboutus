@@ -1,24 +1,40 @@
-# charity-aboutus
+Instruksi Menjalankan Aplikasi Vue
 
-## Project setup
-```
+Clone repositori
+
+git clone https://github.com/ertoello/charity-aboutus.git
+
+
+Masuk ke folder proyek
+
+cd charity-aboutus
+
+
+Instal dependensi
+Pastikan Anda sudah menginstal Node.js dan npm atau yarn.
+
 npm install
-```
 
-### Compiles and hot-reloads for development
-```
+
+atau
+
+yarn install
+
+
+Jalankan aplikasi dalam mode pengembangan
+
 npm run serve
-```
 
-### Compiles and minifies for production
-```
-npm run build
-```
 
-### Lints and fixes files
-```
-npm run lint
-```
+atau
 
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+yarn serve
+
+
+Buka di browser
+Setelah perintah dijalankan, biasanya akan muncul alamat seperti:
+
+http://localhost:8080/
+
+
+Buka alamat tersebut di browser Anda.
